@@ -1,0 +1,20 @@
+
+# Plan Purchase Feature
+
+## Overview
+This feature allows users to view and purchase available plans.
+
+## Features
+1. Display available subscription plans.
+2. Show the price of each plan.
+3. Allow users to select a suitable plan.
+4. Provide a Purchase button.
+5. Display a success message after purchase.
+
+## Benefits
+- Easy plan selection.
+- Simple purchasing process.
+- Better user experience.
+
+## Status
+Feature development completed.
